@@ -1,0 +1,23 @@
+{
+    "total_predictions": 50,
+    "mean_prediction": 59.63160691086077,
+    "drift_detected": true,
+    "alerts": [
+        {
+            "feature": "population_density",
+            "train_mean": 5076.92,
+            "live_mean": 7678.02,
+            "shift": 2601.1000000000004,
+            "threshold": 2512.8,
+            "status": "ALERT"
+        },
+        {
+            "feature": "vaccination_pct",
+            "train_mean": 63.736,
+            "live_mean": 85.58753403534675,
+            "shift": 21.851534035346752,
+            "threshold": 13.18,
+            "status": "ALERT"
+        }
+    ]
+}

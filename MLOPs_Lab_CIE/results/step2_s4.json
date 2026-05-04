@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/heartbeat",
+  "predict_endpoint": "/infer",
+  "port": 9000,
+  "health_response": {
+    "alive": true,
+    "service": "CommuHealth outbreak_risk_score API"
+  },
+  "test_input": {
+    "population_density": 5842,
+    "vaccination_pct": 51.6,
+    "sanitation_index": 4.7,
+    "rainfall_mm": 281.4
+  },
+  "prediction": 47.68978012559711
+}

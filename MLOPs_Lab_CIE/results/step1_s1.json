@@ -1,0 +1,22 @@
+{
+    "experiment_name": "commuhealth-outbreak-risk-score",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 2.682880020896421,
+            "rmse": 3.4581136919264255,
+            "r2": 0.6570741811427294,
+            "mape": 5.186710239816445
+        },
+        {
+            "name": "Ridge",
+            "mae": 2.648818632214551,
+            "rmse": 3.3991782541024578,
+            "r2": 0.6686633103131377,
+            "mape": 5.119022925005224
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "mae",
+    "best_metric_value": 2.648818632214551
+}
